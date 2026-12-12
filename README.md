@@ -8,6 +8,15 @@ The production source code is private. This public repository shows the main fea
 
 The system puts daily business tasks in one application. It connects product and stock control with purchases, orders, sales, and payments. It also gives each user access based on their role.
 
+## Academic Version and Source Code
+
+AmazonFish also has an academic group version developed at Universidad de las Fuerzas Armadas ESPE. That project is a separate aquaculture management platform built with Flutter, FastAPI, SQLAlchemy, and PostgreSQL. It covers inventory, users and roles, orders, sales, and payment evidence. The business system presented here is a later independent implementation using Flutter, a Spring Boot API, PostgreSQL, and Supabase services for a real business and its operational needs.
+
+In the academic project, I contributed as a developer and project manager. My verified development contributions include password policies, SQL injection regression tests, role assignment fixes, authorization for purchase history and payment evidence, and automated backend and Flutter tests. The academic version was developed by a team, and its repository credits the original contributors and distinguishes the later portfolio security improvements prepared with Codex assistance.
+
+- [Academic version and source code](https://github.com/GarciaJonathan01/amazonfish-aquaculture-platform)
+- [Academic version security assessment](https://github.com/GarciaJonathan01/amazonfish-aquaculture-platform/blob/main/docs/security/ASSESSMENT.md)
+
 ## Main Features
 
 - Product management with images
